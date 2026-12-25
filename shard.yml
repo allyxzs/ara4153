@@ -1,0 +1,10 @@
+name: ara4153
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Vaccination & Deworming Chronicler — Chronicler for vaccination & deworming with a timeline, described photos, milestones and a look back (ARA 4153, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4153:
+    main: src/main.cr
